@@ -1,0 +1,5 @@
+destructing objets
+
+les fonctions sur les tableaux : map filter find reduce
+
+destructing les tableaux
