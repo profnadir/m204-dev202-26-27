@@ -1,0 +1,36 @@
+les concepts de base du web front-end
+
+html css js + bootstrap + ajax + jquery
+
+frameworks backend
+
+js => nodejs expressjs 
+php => laravel symfony 
+java => spring
+py => django ruby
+
+frameworks frontend
+
+css => bootstrap, tailwind (de presentation)
+reactjs, vuejs, angularjs (applicatif)
+
+https://roadmap.sh/
+
+React 
+c’est une librairie javascript 
+pour créer des interfaces utilisateur frontend
+développée par Facebook 
+open source
+
+VDOM est une copie du vrai DOM dans la mémoire syncronisée par ReactDOM : 
+réconsiliation
+
+Les aspects avancés de JavaScript : ES6
+
+POO class objets ..
+
+les modules 
+
+template literals : `${salutation} ${nom}`
+
+L'opérateur conditionnel ternaire

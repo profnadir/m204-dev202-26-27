@@ -1,0 +1,22 @@
+Object destructing
+
+Opérations sur les tableaux: 
+
+map:
+    return [];
+    n => n
+    map(function) : callback
+
+filter 
+
+    return []
+    n =>  m<=n
+    filter(condition)
+
+find
+    return 1er element // undefined
+    find(condition)
+
+reduce
+    return number
+    reduce (function , 0)
